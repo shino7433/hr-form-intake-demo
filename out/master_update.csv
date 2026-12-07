@@ -1,0 +1,13 @@
+employee_id,field,before,after,effective_date,source_file
+E0003,postal_code,143-0016,152-0004,2027-01-05,f01_address_change.pdf
+E0003,address,東京都大田区大森北4-2-4,東京都目黒区鷹番2-14-3 メゾン鷹番201,2027-01-05,f01_address_change.pdf
+E0011,postal_code,167-0051,150-0001,2026-12-20,f02_address_change.pdf
+E0011,address,東京都杉並区荻窪2-18-3,東京都渋谷区神宮前4-9-12,2026-12-20,f02_address_change.pdf
+E0007,commute_route,JR京浜東北線 浦和〜東京,JR山手線 目黒〜東京(品川乗換),2027-01-01,f03_commute_change.pdf
+E0007,monthly_pass_yen,21470,13820,2027-01-01,f03_commute_change.pdf
+E0019,commute_route,JR中央線 三鷹〜東京,京王線 調布〜新宿,2026-12-16,f04_commute_change.pdf
+E0019,monthly_pass_yen,20110,14190,2026-12-16,f04_commute_change.pdf
+E0014,last_name,佐藤,高橋,2026-12-01,f05_name_change.pdf
+E0014,last_name_kana,サトウ,タカハシ,2026-12-01,f05_name_change.pdf
+E0005,dependents_count,2,3,2026-11-28,f06_dependent_add.pdf
+E0022,dependents_count,1,0,2027-01-01,f07_dependent_remove.pdf
